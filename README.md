@@ -12,4 +12,4 @@ Blender-first production for **In This Town — Huss Multiverse of Margins**. Th
 
 See [workflow](docs/WORKFLOW.md), [roadmap](docs/ROADMAP.md), and [production specification](productions/in-this-town/README.md).
 
-Status: B00.3 scene construction and reference import confirmed by owner screenshot; saved outputs pending validation. See the roadmap for the active checkpoint. Blender 4.2+ target. No paid dependencies.
+Status: B00.4 technical smoke test passed on Blender 5.3.1 / BLENDER_EEVEE; render and project creation confirmed, final visual/reopen review pending. See the roadmap for the active checkpoint. Blender 4.2+ target. No paid dependencies.
