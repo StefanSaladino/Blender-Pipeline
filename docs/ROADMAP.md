@@ -1,14 +1,14 @@
 # In This Town — Blender production roadmap
 
-## Current checkpoint: B00.4 — technical smoke test passed — 2026-12-13 (Toronto)
+## Current checkpoint: B01 — first appearance prototype delivered — 2026-12-13 (Toronto)
 
-**Next action:** owner visually checks preview.png and reopens workspace.blend from `renders/B00/20261214T040404364168Z/`. Accept B00, then begin B01.1.
+**Next action:** pull main, run `scripts/b01_huss_blockout.py` in Blender, and review the latest `renders/B01/` front, side, three-quarter preview, close-up and report. B00 is closed; B01 visual approval pending.
 
 - [x] B00.1 — Install Blender, initialize the new repository and connect local Git workflow.
 - [x] B00.2 — Locked production assets committed (`ae0b331`); canonical timeline verified on main. Smoke script delivered and EEVEE compatibility patched (`f540561`).
 - [x] B00.3 — Owner screenshot shows the generated blue cube, camera/light guides and approved Huss reference in Blender. Scene construction and reference loading confirmed.
 - [x] B00.4 — Owner supplied report.json: Blender 5.3.1, BLENDER_EEVEE, 540x960, 30 fps, exactly one reference match; reference_loaded, preview_created and project_created all true. Owner screenshot shows both completed output folders. PNG and blend file creation confirmed; visual inspection and reopen still pending.
-- [ ] B00.5 — Owner checks preview visually, reopens workspace.blend and accepts setup.
+- [x] B00.5 — Owner confirmed blue cube preview and successful opening of workspace.blend; authorized next phase.
 
 No character model or animation has yet been approved.
 
@@ -20,8 +20,8 @@ In This Town — Huss Multiverse of Margins. Preserve the 26 approved storyboard
 
 | Gate | Status | Deliverable |
 |---|---|---|
-| B00 | Technical pass; final review pending | Local scene, reference and output creation confirmed |
-| B01 | Next | Huss model prototype |
+| B00 | Complete | Local scene, reference and output creation confirmed |
+| B01 | Prototype committed; local review pending | Huss model prototype |
 | B02 | Pending | Owner-approved character appearance |
 | B03 | Pending | Reusable articulated rig |
 | B04 | Pending | Convincing pushups |
@@ -34,6 +34,7 @@ In This Town — Huss Multiverse of Margins. Preserve the 26 approved storyboard
 ## Execution plan and acceptance gates
 
 ### B01 — Huss construction (appearance only)
+Current prototype: `scripts/b01_huss_blockout.py` (commit `caff6a3`). A01 and S24 reviewed: rounded block head, vertical oval eyes and smile, golden yellow skin, cobalt hoodie with folded collar, pale cords, three gold chest squares, pouch, ribbed blue beanie with raised gold star, charcoal block pants and dark footwear. Side/rear details and dimensions remain provisional. Four review renders and saved project are scripted; no local execution or visual approval yet. No rig.
 - B01.1: Study A01_Huss and relevant locked frames; document silhouette, proportions, face, clothing, star beanie and material cues. Unseen views are provisional.
 - B01.2: Build editable head, torso, hands and limbs using native Blender geometry, faithful block proportions and appropriate edge treatment. No rig yet.
 - B01.3: Add face, hoodie details, pants, shoes, beanie and star. Prioritize reference fidelity over generic toy styling.
@@ -101,3 +102,4 @@ Read AGENTS.md and this roadmap at the beginning of each development pass. Ident
 | 2026-12-13 | B00.1–2 | Repository and assets committed; EEVEE compatibility fix on main | Local execution |
 | 2026-12-13 | B00.3 | Owner photo shows blue test cube and approved reference | Verify saved outputs (B00.4) |
 | 2026-12-13 | B00.4 | Owner report: Blender 5.3.1 / BLENDER_EEVEE; reference, PNG and project creation true; 540x960 / 30 fps; visual approval pending | Inspect PNG and reopen blend (B00.5) |
+| 2026-12-13 | B00.5 / B01 | Owner confirmed preview and saved project open; B01 native mesh prototype committed (`caff6a3`) | Pull and render four views locally |
