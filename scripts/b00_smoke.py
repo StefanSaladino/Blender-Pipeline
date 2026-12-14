@@ -36,7 +36,15 @@ def main():
     output = root / "renders" / "B00" / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
     output.mkdir(parents=True, exist_ok=False)
     scene = bpy.data.scenes.new("B00_Workspace")
-    scene.render.engine = "BLENDER_EEVEE_NEXT"
+    # EEVEE identifier differs across Blender releases.
+    for engine in ("BLENDER_EEVEE_NEXT", "BLENDER_EEVEE"):
+        try:
+            scene.render.engine = engine
+            break
+        except (TypeError, ValueError):
+            continue
+    else:
+        raise RuntimeError("No supported EEVEE render engine found.")
     scene.render.resolution_x = 540
     scene.render.resolution_y = 960
     scene.render.resolution_percentage = 100
@@ -100,6 +108,7 @@ def main():
     report = {"blender_version": bpy.app.version_string,
               "reference_loaded": reference_loaded, "reference_matches": len(refs),
               "resolution": [540,960], "fps": 30,
+              "render_engine": scene.render.engine,
               "preview_created": (output / "preview.png").is_file(),
               "project_created": (output / "workspace.blend").is_file(),
               "visual_approval": "pending"}
