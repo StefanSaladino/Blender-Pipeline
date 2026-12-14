@@ -1,31 +1,15 @@
 # Blender Pipeline
 
-A Blender-native, Python-driven animation production workspace. Start with one character and a verified local workflow; do not build a custom renderer.
+Blender-first production for **In This Town — Huss Multiverse of Margins**. The film comes first. The reusable studio grows only from approved production needs.
 
-## Quick start (Windows)
+## Start here (Windows)
 
-1. Clone this repository in GitHub Desktop.
-2. Put your extracted, approved production assets under `assets/` (local only). Keep the original archive backed up separately.
-3. Open Blender with a fresh General project. Select Scripting, then Open in the Text Editor, and choose `scripts/b00_smoke.py` from the clone.
-4. Run Script (Alt+P while hovering over the Text Editor). This creates a separate test scene, renders a vertical preview and saves a copy of the project to a new timestamped folder under `renders/B00/`.
-5. Review the PNG and share the result and Blender version. Do not begin character production until B00 is approved.
+1. Clone this repository using GitHub Desktop.
+2. Extract the original Huss_Production_Assets_Locked ZIP into the clone's `assets/` folder, preserving its internal `Huss_Multiverse_of_Margins/` directory. The approved assets may be tracked in this public repo; only upload media you have permission to redistribute.
+3. In Blender, open a new General project, then the Scripting workspace. In the Text Editor click Open and select `scripts/b00_smoke.py`. Press Alt+P over that editor (Run Script).
+4. The script creates a separate B00 test scene, imports the Huss reference if present, renders a 540x960 preview and saves a Blender project copy in `renders/B00/<timestamp>/`. Review the PNG and report the result before B01.
+5. In GitHub Desktop, use Pull Origin for each subsequent development pass.
 
-Alternatively, run the same script from PowerShell (replace the executable path with your installed version):
+See [workflow](docs/WORKFLOW.md), [roadmap](docs/ROADMAP.md), and [production specification](productions/in-this-town/README.md).
 
-```powershell
-& "C:\Program Files\Blender Foundation\Blender 4.5\blender.exe" --background --factory-startup --python-exit-code 1 --python ".\scripts\b00_smoke.py"
-```
-
-Run from the repository root. Blender 4.5 in the path is an example, not a required version. Target Blender 4.2+; local compatibility must be confirmed.
-
-## Rules
-
-- Approved assets, original soundtrack and timeline are authoritative and immutable.
-- No private production media, personal paths, or generated project/render files in Git.
-- Use Blender for geometry, rigs, lighting and rendering. No image warping or custom rendering backend.
-- Require human visual approval at every milestone.
-- No new paid tools, assets or cloud rendering without explicit approval.
-
-See [roadmap](docs/ROADMAP.md) and [workflow](docs/WORKFLOW.md).
-
-Status: B00 implementation pending local execution and visual approval. No completed character or film is claimed.
+Status: B00 script ready for local testing; no visual approval yet. Blender 4.2+ target. No paid dependencies.
