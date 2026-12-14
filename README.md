@@ -12,4 +12,4 @@ Blender-first production for **In This Town — Huss Multiverse of Margins**. Th
 
 See [workflow](docs/WORKFLOW.md), [roadmap](docs/ROADMAP.md), and [production specification](productions/in-this-town/README.md).
 
-Status: B00.4 technical smoke test passed on Blender 5.3.1 / BLENDER_EEVEE; render and project creation confirmed, final visual/reopen review pending. See the roadmap for the active checkpoint. Blender 4.2+ target. No paid dependencies.
+Status: B00 complete on Blender 5.3.1 / BLENDER_EEVEE. B01 prototype ready for local review: pull main and open/run `scripts/b01_huss_blockout.py`. Review four renders and report in the newest `renders/B01/` folder. No character visual approval yet. See the roadmap for the active checkpoint. Blender 4.2+ target. No paid dependencies.
