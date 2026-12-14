@@ -1,8 +1,8 @@
 # In This Town — Blender production roadmap
 
-## Current checkpoint: B01 — first appearance prototype delivered — 2026-12-13 (Toronto)
+## Current checkpoint: B02.1 — silhouette and garment refinement delivered — 2026-12-13 (Toronto)
 
-**Next action:** pull main, run `scripts/b01_huss_blockout.py` in Blender, and review the latest `renders/B01/` front, side, three-quarter preview, close-up and report. B00 is closed; B01 visual approval pending.
+**Next action:** pull main and run `scripts/b02_01_huss_refinement.py` in Blender. Compare the five actual PNG renders in `renders/B02/B02.1/<timestamp>/` against B01 and A01. Review the report. B01 is accepted as the prototype baseline; final character approval is pending B02.
 
 - [x] B00.1 — Install Blender, initialize the new repository and connect local Git workflow.
 - [x] B00.2 — Locked production assets committed (`ae0b331`); canonical timeline verified on main. Smoke script delivered and EEVEE compatibility patched (`f540561`).
@@ -21,8 +21,8 @@ In This Town — Huss Multiverse of Margins. Preserve the 26 approved storyboard
 | Gate | Status | Deliverable |
 |---|---|---|
 | B00 | Complete | Local scene, reference and output creation confirmed |
-| B01 | Prototype committed; local review pending | Huss model prototype |
-| B02 | Pending | Owner-approved character appearance |
+| B01 | Complete — prototype reviewed | Huss model prototype; owner confirmed significant improvement |
+| B02 | B02.1 committed; local review pending | Owner-approved character appearance |
 | B03 | Pending | Reusable articulated rig |
 | B04 | Pending | Convincing pushups |
 | B05 | Pending | Approved acting and motion library |
@@ -34,7 +34,7 @@ In This Town — Huss Multiverse of Margins. Preserve the 26 approved storyboard
 ## Execution plan and acceptance gates
 
 ### B01 — Huss construction (appearance only)
-Current prototype: `scripts/b01_huss_blockout.py` (commit `caff6a3`). A01 and S24 reviewed: rounded block head, vertical oval eyes and smile, golden yellow skin, cobalt hoodie with folded collar, pale cords, three gold chest squares, pouch, ribbed blue beanie with raised gold star, charcoal block pants and dark footwear. Side/rear details and dimensions remain provisional. Four review renders and saved project are scripted; no local execution or visual approval yet. No rig.
+Current prototype: `scripts/b01_huss_blockout.py` (commit `caff6a3`). A01 and S24 reviewed: rounded block head, vertical oval eyes and smile, golden yellow skin, cobalt hoodie with folded collar, pale cords, three gold chest squares, pouch, ribbed blue beanie with raised gold star, charcoal block pants and dark footwear. Side/rear details and dimensions remain provisional. Owner screenshot confirms generated Huss in Blender alongside A01; owner called it a significant step in the correct direction and authorized B02.1. Actual B01 PNGs and report have not been inspected here. Baseline retained unchanged. No rig.
 - B01.1: Study A01_Huss and relevant locked frames; document silhouette, proportions, face, clothing, star beanie and material cues. Unseen views are provisional.
 - B01.2: Build editable head, torso, hands and limbs using native Blender geometry, faithful block proportions and appropriate edge treatment. No rig yet.
 - B01.3: Add face, hoodie details, pants, shoes, beanie and star. Prioritize reference fidelity over generic toy styling.
@@ -42,7 +42,7 @@ Current prototype: `scripts/b01_huss_blockout.py` (commit `caff6a3`). A01 and S2
 - Gate: Owner reviews the prototype. No animation or elaborate environments.
 
 ### B02 — Visual refinement
-- B02.1: Refine silhouette and proportions based on owner feedback.
+- B02.1: Refine silhouette and proportions based on owner feedback. Implemented in `scripts/b02_01_huss_refinement.py` (`a698ac4`): shaped block torso, broader tapered sleeves, larger rounded hands, integrated hem and pouch, folded hood shell with lower front and rear drape, refined head/longer eyes/thinner smile, softer beanie ribs, darker matte fabrics and trousers. Front, side, rear, three-quarter and close-up renders scripted. Local execution and comparison pending.
 - B02.2: Refine expression, wardrobe, material response and geometry detail.
 - B02.3: Inspect neutral and reference-inspired lighting; check rear and side geometry for unintended intersections.
 - Gate: Explicit owner approval of appearance. Preserve approved revision before rigging.
@@ -103,3 +103,4 @@ Read AGENTS.md and this roadmap at the beginning of each development pass. Ident
 | 2026-12-13 | B00.3 | Owner photo shows blue test cube and approved reference | Verify saved outputs (B00.4) |
 | 2026-12-13 | B00.4 | Owner report: Blender 5.3.1 / BLENDER_EEVEE; reference, PNG and project creation true; 540x960 / 30 fps; visual approval pending | Inspect PNG and reopen blend (B00.5) |
 | 2026-12-13 | B00.5 / B01 | Owner confirmed preview and saved project open; B01 native mesh prototype committed (`caff6a3`) | Pull and render four views locally |
+| 2026-12-13 | B01 review / B02.1 | Owner screenshot confirms recognizable native 3D Huss; approved further refinement. B02.1 script committed (`a698ac4`); no rigging or final appearance approval. | Pull and inspect B02.1 actual renders and report |
