@@ -12,4 +12,4 @@ Blender-first production for **In This Town — Huss Multiverse of Margins**. Th
 
 See [workflow](docs/WORKFLOW.md), [roadmap](docs/ROADMAP.md), and [production specification](productions/in-this-town/README.md).
 
-Status: B00 complete on Blender 5.3.1 / BLENDER_EEVEE. B02.4 face and fitted beanie refinement ready for local review: pull main, open/run `scripts/b02_04_huss_face_beanie.py`, and inspect the eight PNG views and report in the newest `renders/B02/B02.4/` folder. Earlier iterations preserved; final appearance approval pending.
+Status: B00 complete on Blender 5.3.1 / BLENDER_EEVEE. B02.5 final appearance candidate ready for local review: pull main, open/run `scripts/b02_05_huss_final_polish.py`, and inspect the eight PNG views and report in the newest `renders/B02/B02.5/` folder. Earlier iterations preserved; explicit final appearance approval required before B03.
