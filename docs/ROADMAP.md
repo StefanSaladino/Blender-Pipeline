@@ -1,8 +1,8 @@
 # In This Town — Blender production roadmap
 
-## Current checkpoint: B02.3 — Roblox reel style correction delivered — 2026-12-13 (Toronto)
+## Current checkpoint: B02.4 — expressive face and fitted beanie delivered — 2026-12-13 (Toronto)
 
-**Next action:** pull main and run `scripts/b02_03_huss_reel_style.py` in Blender. Review front.png, preview.png, closeup.png, cinematic.png, side/rear views and report in `renders/B02/B02.3/<timestamp>/`. Compare against B02.2, A01 and the owner-supplied Huss reel screenshot. Final character approval pending.
+**Next action:** pull main and run `scripts/b02_04_huss_face_beanie.py` in Blender. Review `renders/B02/B02.4/<timestamp>/`, especially face_front.png, hat_side.png, preview.png and report.json. Compare with B02.3 and both owner-supplied reel screenshots. Final appearance approval pending.
 
 - [x] B00.1 — Install Blender, initialize the new repository and connect local Git workflow.
 - [x] B00.2 — Locked production assets committed (`ae0b331`); canonical timeline verified on main. Smoke script delivered and EEVEE compatibility patched (`f540561`).
@@ -22,7 +22,7 @@ In This Town — Huss Multiverse of Margins. Preserve the 26 approved storyboard
 |---|---|---|
 | B00 | Complete | Local scene, reference and output creation confirmed |
 | B01 | Complete — prototype reviewed | Huss model prototype; owner confirmed significant improvement |
-| B02 | B02.3 committed; local review pending | Owner-approved character appearance |
+| B02 | B02.4 committed; local review pending | Owner-approved character appearance |
 | B03 | Pending | Reusable articulated rig |
 | B04 | Pending | Convincing pushups |
 | B05 | Pending | Approved acting and motion library |
@@ -44,7 +44,8 @@ Current prototype: `scripts/b01_huss_blockout.py` (commit `caff6a3`). A01 and S2
 ### B02 — Visual refinement
 - B02.1: Refine silhouette and proportions based on owner feedback. Implemented in `scripts/b02_01_huss_refinement.py` (`a698ac4`): shaped block torso, broader tapered sleeves, larger rounded hands, integrated hem and pouch, folded hood shell with lower front and rear drape, refined head/longer eyes/thinner smile, softer beanie ribs, darker matte fabrics and trousers. Front, side, rear, three-quarter and close-up renders scripted. Owner screenshot confirms updated character in Blender beside A01; owner said we are getting close and authorized the next pass. B02.1 is retained as the comparison baseline; actual PNGs/report not inspected here.
 - B02.2: Implemented in `scripts/b02_02_huss_detail.py` (`1220089`): taller head and softened jaw, fuller folded hat brim, raised star, wider/angular sleeves with subtle profile folds, fuller hood, blue inner neckline covering exposed yellow connector, larger integrated pouch and wider block trousers. Neutral materials, camera positions and lights retained to isolate geometry changes. Additional orange/blue/violet cinematic lighting render uses the same three-quarter camera; neutral lighting restored before saving. Owner viewport screenshot confirms generated B02.2 character. Owner supplied actual Huss reel reference and requested a simpler, less sculpted aesthetic and skin-tone change. Actual PNGs/report not inspected here. B02.2 remains preserved.
-- B02.3: Style correction in `scripts/b02_03_huss_reel_style.py` (`aac6851`): flat-front rounded rectangular head, simple broad torso and straight chunky block limbs, wider pillar-like trousers, reduced garment shaping, smooth stylized materials with no micro-fabric bump, flat eyes and smile, simplified hood and beanie, warm peach skin as explicitly requested. Preserve blue hoodie, three gold chest squares and gold-star beanie. Neutral and cinematic views retained; slightly wider camera framing accommodates the block silhouette. Original artwork remains unchanged. Local execution and visual comparison pending; inspect side/rear for intersections. Do not start B03 without explicit appearance approval.
+- B02.3: Style correction in `scripts/b02_03_huss_reel_style.py` (`aac6851`): flat-front rounded rectangular head, simple broad torso and straight chunky block limbs, wider pillar-like trousers, reduced garment shaping, smooth stylized materials with no micro-fabric bump, flat eyes and smile, simplified hood and beanie, warm peach skin as explicitly requested. Preserve blue hoodie, three gold chest squares and gold-star beanie. Neutral and cinematic views retained; slightly wider camera framing accommodates the block silhouette. Original artwork remains unchanged. Owner viewport photo confirms B02.3 generated; block body and peach skin retained, but head corners visibly penetrate hat and facial marks are too simple. B02.3 preserved as baseline.
+- B02.4: Implemented in `scripts/b02_04_huss_face_beanie.py` (`2f32a8a`): shared rounded-rectangle head/cuff/dome cross-sections, fitted continuous folded brim, gold star follows hat surface, dark oval eyes with catchlights, relaxed expressive eyebrows and surface-conforming smile. The supplied athlete and phone-character reel screenshots inform facial vocabulary, not wardrobe or literal expressions. B02.3 body, peach skin and blue hoodie retained. Analytic cuff/head radial clearance check passed (0.035 Blender units minimum at 101 samples); runtime repeats check. This is not a rendered mesh intersection test. Added front face and side hat closeups. Local execution and visual approval pending.
 - Gate: Explicit owner approval of appearance. Preserve approved revision before rigging.
 
 ### B03 — Rig
@@ -106,3 +107,4 @@ Read AGENTS.md and this roadmap at the beginning of each development pass. Ident
 | 2026-12-13 | B01 review / B02.1 | Owner screenshot confirms recognizable native 3D Huss; approved further refinement. B02.1 script committed (`a698ac4`); no rigging or final appearance approval. | Pull and inspect B02.1 actual renders and report |
 | 2026-12-13 | B02.1 review / B02.2 | Owner viewport photo confirms refinement and authorized next pass. B02.2 script committed (`1220089`); six output views planned, no final visual approval or rigging. | Pull, run and compare neutral/cinematic PNGs and report |
 | 2026-12-13 | B02.2 review / B02.3 | Owner described model as good but too polished relative to actual Huss reel; requested simplification and skin-tone change. B02.3 committed (`aac6851`). | Pull and review new geometry, peach skin and render style; no rigging yet |
+| 2026-12-13 | B02.3 review / B02.4 | Owner flagged simplistic face and beanie clipping; supplied two reel references. B02.4 committed (`2f32a8a`); analytic fit check passed, render review pending. | Pull and inspect face_front.png, hat_side.png and preview.png |
