@@ -1,14 +1,14 @@
 # In This Town — Blender production roadmap
 
-## Current checkpoint: B00.3 — 2026-12-13 (Toronto)
+## Current checkpoint: B00.4 — technical smoke test passed — 2026-12-13 (Toronto)
 
-**Next action:** inspect the latest `renders/B00/<timestamp>/` outputs, close B00, then begin B01.1.
+**Next action:** owner visually checks preview.png and reopens workspace.blend from `renders/B00/20261214T040404364168Z/`. Accept B00, then begin B01.1.
 
 - [x] B00.1 — Install Blender, initialize the new repository and connect local Git workflow.
 - [x] B00.2 — Locked production assets committed (`ae0b331`); canonical timeline verified on main. Smoke script delivered and EEVEE compatibility patched (`f540561`).
 - [x] B00.3 — Owner screenshot shows the generated blue cube, camera/light guides and approved Huss reference in Blender. Scene construction and reference loading confirmed.
-- [ ] B00.4 — Confirm preview.png, reopenable workspace.blend and report.json (reference_loaded, preview_created and project_created true); record tested Blender version and engine.
-- [ ] B00.5 — Owner accepts setup and closes B00.
+- [x] B00.4 — Owner supplied report.json: Blender 5.3.1, BLENDER_EEVEE, 540x960, 30 fps, exactly one reference match; reference_loaded, preview_created and project_created all true. Owner screenshot shows both completed output folders. PNG and blend file creation confirmed; visual inspection and reopen still pending.
+- [ ] B00.5 — Owner checks preview visually, reopens workspace.blend and accepts setup.
 
 No character model or animation has yet been approved.
 
@@ -20,7 +20,7 @@ In This Town — Huss Multiverse of Margins. Preserve the 26 approved storyboard
 
 | Gate | Status | Deliverable |
 |---|---|---|
-| B00 | In progress | Local workflow and saved outputs verified |
+| B00 | Technical pass; final review pending | Local scene, reference and output creation confirmed |
 | B01 | Next | Huss model prototype |
 | B02 | Pending | Owner-approved character appearance |
 | B03 | Pending | Reusable articulated rig |
@@ -100,3 +100,4 @@ Read AGENTS.md and this roadmap at the beginning of each development pass. Ident
 |---|---|---|---|
 | 2026-12-13 | B00.1–2 | Repository and assets committed; EEVEE compatibility fix on main | Local execution |
 | 2026-12-13 | B00.3 | Owner photo shows blue test cube and approved reference | Verify saved outputs (B00.4) |
+| 2026-12-13 | B00.4 | Owner report: Blender 5.3.1 / BLENDER_EEVEE; reference, PNG and project creation true; 540x960 / 30 fps; visual approval pending | Inspect PNG and reopen blend (B00.5) |
