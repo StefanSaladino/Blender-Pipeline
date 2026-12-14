@@ -12,4 +12,4 @@ Blender-first production for **In This Town — Huss Multiverse of Margins**. Th
 
 See [workflow](docs/WORKFLOW.md), [roadmap](docs/ROADMAP.md), and [production specification](productions/in-this-town/README.md).
 
-Status: B00 complete on Blender 5.3.1 / BLENDER_EEVEE; B01 baseline reviewed and retained. B02.1 viewport reviewed and preserved. B02.2 viewport reviewed and preserved. B02.3 simplified Roblox reel style and warm peach skin ready for local testing: pull main and open/run `scripts/b02_03_huss_reel_style.py`. Review the six PNG views (including cinematic.png) and report in the newest `renders/B02/B02.3/` folder. Final character visual approval pending. See the roadmap for the active checkpoint. Blender 4.2+ target. No paid dependencies.
+Status: B00 complete on Blender 5.3.1 / BLENDER_EEVEE. B02.4 face and fitted beanie refinement ready for local review: pull main, open/run `scripts/b02_04_huss_face_beanie.py`, and inspect the eight PNG views and report in the newest `renders/B02/B02.4/` folder. Earlier iterations preserved; final appearance approval pending.
