@@ -14,4 +14,4 @@ Production contract: 78 seconds, 30 fps, 2340 frames, vertical 1080x1920 final, 
 
 Visual objective: a recognizable, expressive, block-character cinematic film matching the approved references. Huss's blue hoodie, star beanie, proportions and expression are key. Use genuine 3D limb articulation rather than distorting original frames. Approved images are references, not replacement rendered geometry.
 
-B01 begins only after B00 passes. The source images and audio are not yet uploaded by the connector.
+B01 begins only after B00 passes. The owner committed locked source assets (ae0b331); the canonical timeline CSV has been verified on main.
