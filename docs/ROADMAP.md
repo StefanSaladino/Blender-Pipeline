@@ -1,16 +1,102 @@
-# Roadmap
+# In This Town — Blender production roadmap
 
-| Gate | Deliverable | Acceptance |
+## Current checkpoint: B00.3 — 2026-12-13 (Toronto)
+
+**Next action:** inspect the latest `renders/B00/<timestamp>/` outputs, close B00, then begin B01.1.
+
+- [x] B00.1 — Install Blender, initialize the new repository and connect local Git workflow.
+- [x] B00.2 — Locked production assets committed (`ae0b331`); canonical timeline verified on main. Smoke script delivered and EEVEE compatibility patched (`f540561`).
+- [x] B00.3 — Owner screenshot shows the generated blue cube, camera/light guides and approved Huss reference in Blender. Scene construction and reference loading confirmed.
+- [ ] B00.4 — Confirm preview.png, reopenable workspace.blend and report.json (reference_loaded, preview_created and project_created true); record tested Blender version and engine.
+- [ ] B00.5 — Owner accepts setup and closes B00.
+
+No character model or animation has yet been approved.
+
+## Locked production contract
+
+In This Town — Huss Multiverse of Margins. Preserve the 26 approved storyboard images, original story, soundtrack and exact editorial timeline, including repeated shots and nonsequential shot IDs. Visual implementation only. Target 78 seconds, 2340 frames at 30 fps, vertical 1080x1920 final and 540x960 draft. No added captions, CTA or outro. No custom renderer, image warping or replacement of locked references. No additional expenditure. Website experiments deferred until film mastery.
+
+## Milestone index
+
+| Gate | Status | Deliverable |
 |---|---|---|
-| B00 | Local Blender workflow | Run script, import approved reference, render PNG, open saved project |
-| B01 | Huss first model | Reference-matched block silhouette, head, face, hoodie, pants, star beanie |
-| B02 | Visual refinement | Owner approval of front, side, three-quarter views and close-up |
-| B03 | Rig | Stable limb hierarchy, believable joint rotations, no clipping in approved test poses |
-| B04 | Pushups | Planted hands/feet, articulated elbows, grounded body, reference-matched motion |
-| B05 | Motion library | Idle, walking, dancing, typing; owner approves each |
-| B06 | Cinematic shot | Reconstruct one locked storyboard shot, lighting, lens, framing, timing |
-| B07 | World and cast | Approved environment and secondary characters |
-| B08 | Film | All locked timeline segments animated, synchronized and assembled; final review |
-| B09 | Reuse | Extract only proven reusable studio components |
+| B00 | In progress | Local workflow and saved outputs verified |
+| B01 | Next | Huss model prototype |
+| B02 | Pending | Owner-approved character appearance |
+| B03 | Pending | Reusable articulated rig |
+| B04 | Pending | Convincing pushups |
+| B05 | Pending | Approved acting and motion library |
+| B06 | Pending | Reference-matched cinematic shot |
+| B07 | Pending | Town and supporting cast |
+| B08 | Pending | Complete animated film |
+| B09 | Pending | Final delivery and proven reusable components |
 
-Current: B00 implemented, pending owner execution. Do not advance automatically.
+## Execution plan and acceptance gates
+
+### B01 — Huss construction (appearance only)
+- B01.1: Study A01_Huss and relevant locked frames; document silhouette, proportions, face, clothing, star beanie and material cues. Unseen views are provisional.
+- B01.2: Build editable head, torso, hands and limbs using native Blender geometry, faithful block proportions and appropriate edge treatment. No rig yet.
+- B01.3: Add face, hoodie details, pants, shoes, beanie and star. Prioritize reference fidelity over generic toy styling.
+- B01.4: Render neutral front, side, three-quarter and close-up views with A01 comparison. Save a reproducible model revision.
+- Gate: Owner reviews the prototype. No animation or elaborate environments.
+
+### B02 — Visual refinement
+- B02.1: Refine silhouette and proportions based on owner feedback.
+- B02.2: Refine expression, wardrobe, material response and geometry detail.
+- B02.3: Inspect neutral and reference-inspired lighting; check rear and side geometry for unintended intersections.
+- Gate: Explicit owner approval of appearance. Preserve approved revision before rigging.
+
+### B03 — Rig
+- B03.1: Native armature with organized root, torso, head and limbs; preserve block silhouette.
+- B03.2: Bind geometry using rigid or weighted attachment as appropriate. Test shoulder, elbow, hip, knee and neck poses.
+- B03.3: Add controls/constraints only as required for grounded movement and pushups.
+- Gate: Pose tests, contact stability and clipping review; owner approves.
+
+### B04 — Pushups
+- B04.1: Reconstruct S03 pose and framing; establish hand and toe anchors.
+- B04.2: Animate descent, bottom, ascent and reset with articulated elbows and aligned torso. No skating or warping.
+- B04.3: Check repeat seam, contact and 30 fps playback; derive repetition timing from master soundtrack and locked cuts.
+- Gate: Owner approves a rendered sequence before reuse.
+
+### B05 — Acting and motion library
+- B05.1: Idle, gaze, head turns and expressive timing.
+- B05.2: Walking with foot contact and weight transfer.
+- B05.3: Typing and prop interaction with correct hand placement.
+- B05.4: S24 celebration/dance with reference-matched acting.
+- Gate: Owner approves each motion preview; save reusable actions only after approval.
+
+### B06 — Cinematography proof
+- B06.1: Recreate one locked shot using Blender lighting, camera, composition and set dressing.
+- B06.2: Refine exposure, color, material response, depth and pacing against reference.
+- B06.3: Render with exact relevant master audio interval and verify frame count.
+- Gate: Owner approves overall cinematic standard before expanding the world.
+
+### B07 — Cast and environments
+- B07.1: Build Nonna, mayor and supporting figures using approved references and distinct character identity.
+- B07.2: Construct required workspace, party/street and other storyboard sets; avoid unnecessary worldbuilding.
+- B07.3: Add props, staging, extras and crowd choreography; verify contacts and continuity.
+- Gate: Approve cast and environments individually, then scene test renders.
+
+### B08 — Film production
+- B08.1: Build shot register directly from canonical CSV; verify frame boundaries, durations, repeats and source media.
+- B08.2: Animate and approve shots in small batches, prioritizing recurring pushups, computer scenes and celebration.
+- B08.3: Produce remaining town, party, mayor, Nonna and climax sequences; preserve locked editorial order.
+- B08.4: Assemble previews against master WAV; inspect rhythm, sync, clipping, interpenetration and stability.
+- B08.5: Owner reviews complete film. Corrections are visual only unless explicitly authorized.
+- Gate: Full film approved, no missing frames or unintended edits.
+
+### B09 — Final delivery and reuse
+- B09.1: Render 1080x1920 at 30 fps; verify final runtime, frame count and audio sync.
+- B09.2: Preserve scripts, approved model/rig revisions, manifests and reproducibility instructions. Generated binaries local by default.
+- B09.3: Document proven reusable assets and workflow. Discuss website integration separately after mastering film production.
+
+## Checkpoint discipline
+
+Read AGENTS.md and this roadmap at the beginning of each development pass. Identify the active substep, implement a coherent small change, verify GitHub changes, have the owner pull and execute locally, inspect output, and update the checkpoint and log. A script commit is not a successful Blender run; a render is not creative approval. Record limitations and do not advance across an unapproved gate.
+
+## Checkpoint log
+
+| Date | Checkpoint | Evidence | Next |
+|---|---|---|---|
+| 2026-12-13 | B00.1–2 | Repository and assets committed; EEVEE compatibility fix on main | Local execution |
+| 2026-12-13 | B00.3 | Owner photo shows blue test cube and approved reference | Verify saved outputs (B00.4) |
