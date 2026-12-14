@@ -1,8 +1,8 @@
 # In This Town — Blender production roadmap
 
-## Current checkpoint: B02.1 — silhouette and garment refinement delivered — 2026-12-13 (Toronto)
+## Current checkpoint: B02.2 — character detail and lighting study delivered — 2026-12-13 (Toronto)
 
-**Next action:** pull main and run `scripts/b02_01_huss_refinement.py` in Blender. Compare the five actual PNG renders in `renders/B02/B02.1/<timestamp>/` against B01 and A01. Review the report. B01 is accepted as the prototype baseline; final character approval is pending B02.
+**Next action:** pull main and run `scripts/b02_02_huss_detail.py` in Blender. Review the six PNGs and report in `renders/B02/B02.2/<timestamp>/`, especially preview.png, closeup.png and cinematic.png. Compare neutral views against B02.1; inspect the hood from side and rear. Final character approval pending.
 
 - [x] B00.1 — Install Blender, initialize the new repository and connect local Git workflow.
 - [x] B00.2 — Locked production assets committed (`ae0b331`); canonical timeline verified on main. Smoke script delivered and EEVEE compatibility patched (`f540561`).
@@ -22,7 +22,7 @@ In This Town — Huss Multiverse of Margins. Preserve the 26 approved storyboard
 |---|---|---|
 | B00 | Complete | Local scene, reference and output creation confirmed |
 | B01 | Complete — prototype reviewed | Huss model prototype; owner confirmed significant improvement |
-| B02 | B02.1 committed; local review pending | Owner-approved character appearance |
+| B02 | B02.2 committed; local review pending | Owner-approved character appearance |
 | B03 | Pending | Reusable articulated rig |
 | B04 | Pending | Convincing pushups |
 | B05 | Pending | Approved acting and motion library |
@@ -42,8 +42,8 @@ Current prototype: `scripts/b01_huss_blockout.py` (commit `caff6a3`). A01 and S2
 - Gate: Owner reviews the prototype. No animation or elaborate environments.
 
 ### B02 — Visual refinement
-- B02.1: Refine silhouette and proportions based on owner feedback. Implemented in `scripts/b02_01_huss_refinement.py` (`a698ac4`): shaped block torso, broader tapered sleeves, larger rounded hands, integrated hem and pouch, folded hood shell with lower front and rear drape, refined head/longer eyes/thinner smile, softer beanie ribs, darker matte fabrics and trousers. Front, side, rear, three-quarter and close-up renders scripted. Local execution and comparison pending.
-- B02.2: Refine expression, wardrobe, material response and geometry detail.
+- B02.1: Refine silhouette and proportions based on owner feedback. Implemented in `scripts/b02_01_huss_refinement.py` (`a698ac4`): shaped block torso, broader tapered sleeves, larger rounded hands, integrated hem and pouch, folded hood shell with lower front and rear drape, refined head/longer eyes/thinner smile, softer beanie ribs, darker matte fabrics and trousers. Front, side, rear, three-quarter and close-up renders scripted. Owner screenshot confirms updated character in Blender beside A01; owner said we are getting close and authorized the next pass. B02.1 is retained as the comparison baseline; actual PNGs/report not inspected here.
+- B02.2: Implemented in `scripts/b02_02_huss_detail.py` (`1220089`): taller head and softened jaw, fuller folded hat brim, raised star, wider/angular sleeves with subtle profile folds, fuller hood, blue inner neckline covering exposed yellow connector, larger integrated pouch and wider block trousers. Neutral materials, camera positions and lights retained to isolate geometry changes. Additional orange/blue/violet cinematic lighting render uses the same three-quarter camera; neutral lighting restored before saving. Local execution and review pending.
 - B02.3: Inspect neutral and reference-inspired lighting; check rear and side geometry for unintended intersections.
 - Gate: Explicit owner approval of appearance. Preserve approved revision before rigging.
 
@@ -104,3 +104,4 @@ Read AGENTS.md and this roadmap at the beginning of each development pass. Ident
 | 2026-12-13 | B00.4 | Owner report: Blender 5.3.1 / BLENDER_EEVEE; reference, PNG and project creation true; 540x960 / 30 fps; visual approval pending | Inspect PNG and reopen blend (B00.5) |
 | 2026-12-13 | B00.5 / B01 | Owner confirmed preview and saved project open; B01 native mesh prototype committed (`caff6a3`) | Pull and render four views locally |
 | 2026-12-13 | B01 review / B02.1 | Owner screenshot confirms recognizable native 3D Huss; approved further refinement. B02.1 script committed (`a698ac4`); no rigging or final appearance approval. | Pull and inspect B02.1 actual renders and report |
+| 2026-12-13 | B02.1 review / B02.2 | Owner viewport photo confirms refinement and authorized next pass. B02.2 script committed (`1220089`); six output views planned, no final visual approval or rigging. | Pull, run and compare neutral/cinematic PNGs and report |
